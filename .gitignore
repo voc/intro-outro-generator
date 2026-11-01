@@ -18,3 +18,4 @@ intro-outro-gen
 .venv
 .direnv
 .envrc
+.godot

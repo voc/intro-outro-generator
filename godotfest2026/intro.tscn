@@ -1,0 +1,1387 @@
+[gd_scene load_steps=172 format=3 uid="uid://cyis64xp4hcaq"]
+
+[ext_resource type="Script" uid="uid://bgg2kfvr7gsn7" path="res://apply_template.gd" id="1_7jfgq"]
+[ext_resource type="Texture2D" uid="uid://dg0xdqxmqggda" path="res://assets/background_flat.png" id="2_nismo"]
+[ext_resource type="Texture2D" uid="uid://gduo7o6r0n4g" path="res://assets/logo.png" id="3_20g0g"]
+[ext_resource type="FontFile" uid="uid://2hl21ifvvtcq" path="res://assets/Montserrat-Medium.ttf" id="4_wcry5"]
+[ext_resource type="AudioStream" uid="uid://cim535mlejx5m" path="res://assets/music.ogg" id="5_nismo"]
+[ext_resource type="SpriteFrames" uid="uid://qda3ckuenta4" path="res://assets/sprite_frames_gleam_6.tres" id="6_20g0g"]
+[ext_resource type="Texture2D" uid="uid://bp3cufnhvk83d" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00000.jpg" id="7_rr4wi"]
+[ext_resource type="Texture2D" uid="uid://v58vy7f8eb3h" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00001.jpg" id="8_mq7ga"]
+[ext_resource type="Texture2D" uid="uid://cnom0dw8usfig" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00002.jpg" id="9_5fwf0"]
+[ext_resource type="Texture2D" uid="uid://qdtb4vo4tfm0" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00003.jpg" id="10_2yju1"]
+[ext_resource type="Texture2D" uid="uid://mf6kplai46bm" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00004.jpg" id="11_hshqm"]
+[ext_resource type="Texture2D" uid="uid://bep3u2457pk8k" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00005.jpg" id="12_rbsjt"]
+[ext_resource type="Texture2D" uid="uid://2u4two8tvgub" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00006.jpg" id="13_v1k16"]
+[ext_resource type="Texture2D" uid="uid://byh7a61jfrkof" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00007.jpg" id="14_ikarx"]
+[ext_resource type="Texture2D" uid="uid://dcnn4v0q0cqi5" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00008.jpg" id="15_tpmgm"]
+[ext_resource type="Texture2D" uid="uid://dno8vjc6w8uk1" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00009.jpg" id="16_atgev"]
+[ext_resource type="Texture2D" uid="uid://nxoxqepkit07" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00010.jpg" id="17_n1w7e"]
+[ext_resource type="Texture2D" uid="uid://daa4312072i1j" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00011.jpg" id="18_0jeur"]
+[ext_resource type="Texture2D" uid="uid://bx7pgwnmwr87x" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00012.jpg" id="19_6ft4n"]
+[ext_resource type="Texture2D" uid="uid://c3lgt5rvevmla" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00013.jpg" id="20_8cyah"]
+[ext_resource type="Texture2D" uid="uid://b0dqwt38pi7ab" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00014.jpg" id="21_fk6oj"]
+[ext_resource type="Texture2D" uid="uid://djxegpkuyffa8" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00015.jpg" id="22_ynhbd"]
+[ext_resource type="Texture2D" uid="uid://b2iu5hsg32c44" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00016.jpg" id="23_m3t37"]
+[ext_resource type="Texture2D" uid="uid://c2sjnnk4erm3n" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00017.jpg" id="24_r80p6"]
+[ext_resource type="Texture2D" uid="uid://cktxjr4aenfs5" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00018.jpg" id="25_drypp"]
+[ext_resource type="Texture2D" uid="uid://xuifkp20dulg" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00019.jpg" id="26_ijlys"]
+[ext_resource type="Texture2D" uid="uid://cfm3iqb1lssv1" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00020.jpg" id="27_bbfg8"]
+[ext_resource type="Texture2D" uid="uid://crejfeaj7vcer" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00021.jpg" id="28_2i2rp"]
+[ext_resource type="Texture2D" uid="uid://c7fdqjl0ujh31" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00022.jpg" id="29_otbi5"]
+[ext_resource type="Texture2D" uid="uid://cjuwclk817154" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00023.jpg" id="30_ui270"]
+[ext_resource type="Texture2D" uid="uid://cfd7m8416xjih" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00024.jpg" id="31_mi3s4"]
+[ext_resource type="Texture2D" uid="uid://dq42iaalq05xd" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00025.jpg" id="32_uuh7m"]
+[ext_resource type="Texture2D" uid="uid://hlipdmxf6wdp" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00026.jpg" id="33_uvrjt"]
+[ext_resource type="Texture2D" uid="uid://vgs1wofpd105" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00027.jpg" id="34_8roxd"]
+[ext_resource type="Texture2D" uid="uid://c0s1pcnfntu2j" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00028.jpg" id="35_6lrit"]
+[ext_resource type="Texture2D" uid="uid://elny1eo811kc" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00029.jpg" id="36_px5cq"]
+[ext_resource type="Texture2D" uid="uid://bs8t4eumfmdnl" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00030.jpg" id="37_vdsed"]
+[ext_resource type="Texture2D" uid="uid://l3x6xl5ut72f" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00031.jpg" id="38_2wnn0"]
+[ext_resource type="Texture2D" uid="uid://c7iwxvnxrarpb" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00032.jpg" id="39_6uujt"]
+[ext_resource type="Texture2D" uid="uid://yclhmgqeip8k" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00033.jpg" id="40_58njv"]
+[ext_resource type="Texture2D" uid="uid://cawcca1bm3tsj" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00034.jpg" id="41_7xvv2"]
+[ext_resource type="Texture2D" uid="uid://bkxvx5eal0yqd" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00035.jpg" id="42_2uboq"]
+[ext_resource type="Texture2D" uid="uid://dsnpdv5spjjvg" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00036.jpg" id="43_fh14g"]
+[ext_resource type="Texture2D" uid="uid://djtrfaswwv6m6" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00037.jpg" id="44_20m0g"]
+[ext_resource type="Texture2D" uid="uid://ol6ige2judgg" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00038.jpg" id="45_pn2ky"]
+[ext_resource type="Texture2D" uid="uid://7gm38lwgi771" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00039.jpg" id="46_50cwc"]
+[ext_resource type="Texture2D" uid="uid://nc623y0e1yhr" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00040.jpg" id="47_ov7kp"]
+[ext_resource type="Texture2D" uid="uid://djm3gcfmdnnip" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00041.jpg" id="48_0v0a0"]
+[ext_resource type="Texture2D" uid="uid://cemaeawde8wqh" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00042.jpg" id="49_0b6bc"]
+[ext_resource type="Texture2D" uid="uid://budgsgf7mjxby" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00043.jpg" id="50_i614r"]
+[ext_resource type="Texture2D" uid="uid://b8wa1otsxurxw" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00044.jpg" id="51_ihd6y"]
+[ext_resource type="Texture2D" uid="uid://cstrlh75yl0lf" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00045.jpg" id="52_7sn7l"]
+[ext_resource type="Texture2D" uid="uid://d070w6isftid" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00046.jpg" id="53_m1ccv"]
+[ext_resource type="Texture2D" uid="uid://cwea04uud70cm" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00047.jpg" id="54_yj2m0"]
+[ext_resource type="Texture2D" uid="uid://bejgduas5wya1" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00048.jpg" id="55_tinak"]
+[ext_resource type="Texture2D" uid="uid://dip5rgoahurpg" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00049.jpg" id="56_r0p7s"]
+[ext_resource type="Texture2D" uid="uid://c55jedyhk7l4d" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00050.jpg" id="57_gis6m"]
+[ext_resource type="Texture2D" uid="uid://cn7slj75bnf31" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00051.jpg" id="58_nrt63"]
+[ext_resource type="Texture2D" uid="uid://bmhefx5hpv7ab" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00052.jpg" id="59_m5he7"]
+[ext_resource type="Texture2D" uid="uid://yoff4sofel86" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00053.jpg" id="60_8gupu"]
+[ext_resource type="Texture2D" uid="uid://ccfbynute6rct" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00054.jpg" id="61_d5v2j"]
+[ext_resource type="Texture2D" uid="uid://t3tgiyf8e53q" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00055.jpg" id="62_ob8yy"]
+[ext_resource type="Texture2D" uid="uid://b72kn2hovqroq" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00056.jpg" id="63_r1q8v"]
+[ext_resource type="Texture2D" uid="uid://6kwr06eecllt" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00057.jpg" id="64_6fqsk"]
+[ext_resource type="Texture2D" uid="uid://dj8nerpwei3ox" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00058.jpg" id="65_w4m14"]
+[ext_resource type="Texture2D" uid="uid://dttuefxbh8423" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00059.jpg" id="66_3gs8p"]
+[ext_resource type="Texture2D" uid="uid://dvjk3unpjhux5" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00060.jpg" id="67_rbrvh"]
+[ext_resource type="Texture2D" uid="uid://bn5mk6msfbcf0" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00061.jpg" id="68_d6fro"]
+[ext_resource type="Texture2D" uid="uid://oi2kuxmpjjob" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00062.jpg" id="69_ch577"]
+[ext_resource type="Texture2D" uid="uid://5bcd4id8o6cb" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00063.jpg" id="70_i48tj"]
+[ext_resource type="Texture2D" uid="uid://cykyx7hwaxwpl" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00064.jpg" id="71_l53g4"]
+[ext_resource type="Texture2D" uid="uid://dnoq8t4eyob0q" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00065.jpg" id="72_wd82x"]
+[ext_resource type="Texture2D" uid="uid://cnflstcs4oycu" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00066.jpg" id="73_bvjk5"]
+[ext_resource type="Texture2D" uid="uid://cx8wrvnpdkj3h" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00067.jpg" id="74_oijrg"]
+[ext_resource type="Texture2D" uid="uid://56xltgtc1h4m" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00068.jpg" id="75_07tyd"]
+[ext_resource type="Texture2D" uid="uid://duqu70ma4cbst" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00069.jpg" id="76_ayxvx"]
+[ext_resource type="Texture2D" uid="uid://b6a6wfeny4yb0" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00070.jpg" id="77_j1d4s"]
+[ext_resource type="Texture2D" uid="uid://c0quyr6378y24" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00071.jpg" id="78_fwp6r"]
+[ext_resource type="Texture2D" uid="uid://x0akrbybulvs" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00072.jpg" id="79_2yixu"]
+[ext_resource type="Texture2D" uid="uid://dchsnuktxykqk" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00073.jpg" id="80_lrmhp"]
+[ext_resource type="Texture2D" uid="uid://dm03jw4n3miim" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00074.jpg" id="81_n1rwo"]
+[ext_resource type="Texture2D" uid="uid://cntnjj282qje6" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00075.jpg" id="82_myngq"]
+[ext_resource type="Texture2D" uid="uid://bmb4og7fuygjl" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00076.jpg" id="83_1sx18"]
+[ext_resource type="Texture2D" uid="uid://byokqu8q4sr1i" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00077.jpg" id="84_qjj3j"]
+[ext_resource type="Texture2D" uid="uid://ci1r81u0ftesw" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00078.jpg" id="85_hqow0"]
+[ext_resource type="Texture2D" uid="uid://ba4v8f833o8q3" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00079.jpg" id="86_tj7pm"]
+[ext_resource type="Texture2D" uid="uid://dwv01fduh6iko" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00080.jpg" id="87_1am41"]
+[ext_resource type="Texture2D" uid="uid://c17s0lydgkovn" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00081.jpg" id="88_rab8d"]
+[ext_resource type="Texture2D" uid="uid://c3rtrvwrjetl5" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00082.jpg" id="89_m1yyq"]
+[ext_resource type="Texture2D" uid="uid://dsxq7eu5a6xp8" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00083.jpg" id="90_6ejoq"]
+[ext_resource type="Texture2D" uid="uid://d27tv6tx3yb6p" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00084.jpg" id="91_hdmb1"]
+[ext_resource type="Texture2D" uid="uid://dtscnmaqlpkrh" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00085.jpg" id="92_65rdi"]
+[ext_resource type="Texture2D" uid="uid://bx4oohjk0xuqa" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00086.jpg" id="93_fnfal"]
+[ext_resource type="Texture2D" uid="uid://bp5s4b0b5fs0f" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00087.jpg" id="94_wibdv"]
+[ext_resource type="Texture2D" uid="uid://bvercas6rhr5a" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00088.jpg" id="95_5wvu1"]
+[ext_resource type="Texture2D" uid="uid://cwlghpwqymp8q" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00089.jpg" id="96_uh3xs"]
+[ext_resource type="Texture2D" uid="uid://c8qbnqifnnlo" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00090.jpg" id="97_ckqdk"]
+[ext_resource type="Texture2D" uid="uid://bqetrvm7cai5j" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00091.jpg" id="98_810p4"]
+[ext_resource type="Texture2D" uid="uid://blwytjub1hhrq" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00092.jpg" id="99_bgevw"]
+[ext_resource type="Texture2D" uid="uid://dj63nn1ls1gi7" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00093.jpg" id="100_ysccn"]
+[ext_resource type="Texture2D" uid="uid://drlec6o6aev5k" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00094.jpg" id="101_kyqxs"]
+[ext_resource type="Texture2D" uid="uid://bfgvrc7cjxluy" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00095.jpg" id="102_6eq4d"]
+[ext_resource type="Texture2D" uid="uid://dyffo2tkrs8ps" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00096.jpg" id="103_k3kjx"]
+[ext_resource type="Texture2D" uid="uid://vxqfw4etf6y7" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00097.jpg" id="104_71l2h"]
+[ext_resource type="Texture2D" uid="uid://cbfhx0v148nyn" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00098.jpg" id="105_2th2a"]
+[ext_resource type="Texture2D" uid="uid://b6cvclh182lyc" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00099.jpg" id="106_fj8vo"]
+[ext_resource type="Texture2D" uid="uid://s6vhiapuc3i" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00100.jpg" id="107_uhqgs"]
+[ext_resource type="Texture2D" uid="uid://dhvirau5nwiqg" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00101.jpg" id="108_mrpg1"]
+[ext_resource type="Texture2D" uid="uid://dmualfcwlnw8d" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00102.jpg" id="109_y5g7u"]
+[ext_resource type="Texture2D" uid="uid://dxym50b8bv2hs" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00103.jpg" id="110_38v4f"]
+[ext_resource type="Texture2D" uid="uid://d36loj8htr3ir" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00104.jpg" id="111_wi477"]
+[ext_resource type="Texture2D" uid="uid://bsdp16fwl1ac6" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00105.jpg" id="112_ivrau"]
+[ext_resource type="Texture2D" uid="uid://d2if5nxsf5knr" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00106.jpg" id="113_pstop"]
+[ext_resource type="Texture2D" uid="uid://bd35g0n6d7874" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00107.jpg" id="114_0sb3y"]
+[ext_resource type="Texture2D" uid="uid://b7qfn44aiudpw" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00108.jpg" id="115_x4m00"]
+[ext_resource type="Texture2D" uid="uid://bs6a7v3limmye" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00109.jpg" id="116_e7cd3"]
+[ext_resource type="Texture2D" uid="uid://biw6851eo0a5k" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00110.jpg" id="117_5uj3q"]
+[ext_resource type="Texture2D" uid="uid://dg8clahc76kig" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00111.jpg" id="118_e6pxw"]
+[ext_resource type="Texture2D" uid="uid://cklwfykkbbmwo" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00112.jpg" id="119_h5a8e"]
+[ext_resource type="Texture2D" uid="uid://cag4cwdiibg1i" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00113.jpg" id="120_60jeb"]
+[ext_resource type="Texture2D" uid="uid://n2wbif1gbll8" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00114.jpg" id="121_4w8qi"]
+[ext_resource type="Texture2D" uid="uid://bt273fk3mvy8s" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00115.jpg" id="122_41xyy"]
+[ext_resource type="Texture2D" uid="uid://coyahebu8e1ab" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00116.jpg" id="123_v3o5l"]
+[ext_resource type="Texture2D" uid="uid://2qiwohp8kgrk" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00117.jpg" id="124_irgrq"]
+[ext_resource type="Texture2D" uid="uid://cqt2cyfhml704" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00118.jpg" id="125_kcb7q"]
+[ext_resource type="Texture2D" uid="uid://b8xuh77m6wx6n" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00119.jpg" id="126_u5gm0"]
+[ext_resource type="Texture2D" uid="uid://bpyaqcaje0qvs" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00120.jpg" id="127_eaivk"]
+[ext_resource type="Texture2D" uid="uid://dibicu7wtw67d" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00121.jpg" id="128_aqb8p"]
+[ext_resource type="Texture2D" uid="uid://dye4a13vaxb0x" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00122.jpg" id="129_c58io"]
+[ext_resource type="Texture2D" uid="uid://1g2gvoxx4klt" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00123.jpg" id="130_e8o8x"]
+[ext_resource type="Texture2D" uid="uid://cf1pygia1x2wg" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00124.jpg" id="131_vl1u8"]
+[ext_resource type="Texture2D" uid="uid://c80or1ha7hwvf" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00125.jpg" id="132_k3e0k"]
+[ext_resource type="Texture2D" uid="uid://jc0i1y7jh82i" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00126.jpg" id="133_iewac"]
+[ext_resource type="Texture2D" uid="uid://cla1t66actxod" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00127.jpg" id="134_nyefg"]
+[ext_resource type="Texture2D" uid="uid://cndreo2cp1v11" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00128.jpg" id="135_22n1a"]
+[ext_resource type="Texture2D" uid="uid://dt2savcpktn4q" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00129.jpg" id="136_21bya"]
+[ext_resource type="Texture2D" uid="uid://c0137u5wp0b15" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00130.jpg" id="137_pvx11"]
+[ext_resource type="Texture2D" uid="uid://bv3xjiit2p81t" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00131.jpg" id="138_8nqrl"]
+[ext_resource type="Texture2D" uid="uid://m2kllnoawohs" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00132.jpg" id="139_hq4vp"]
+[ext_resource type="Texture2D" uid="uid://c03q6wxp64hoh" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00133.jpg" id="140_2oopv"]
+[ext_resource type="Texture2D" uid="uid://cpavnwk33l5rl" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00134.jpg" id="141_hpr7o"]
+[ext_resource type="Texture2D" uid="uid://cfkrl224yrsl0" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00135.jpg" id="142_jwna0"]
+[ext_resource type="Texture2D" uid="uid://emr8x2wgs27v" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00136.jpg" id="143_71sg6"]
+[ext_resource type="Texture2D" uid="uid://cuu8hjhg605wi" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00137.jpg" id="144_vm0lg"]
+[ext_resource type="Texture2D" uid="uid://ofl713cpr5xq" path="res://assets/image_sequences/Blue_Gleam_7/Blue_Gleam_7_00138.jpg" id="145_w4rwt"]
+
+[sub_resource type="GDScript" id="GDScript_2jola"]
+script/source = "extends Node
+
+# The project can be started from command line with the data as parameters:
+# --id=\"talk-id\"
+# --title=\"How to render intros using Godot\"
+# --subtitle=\"Using Movie Mode\"
+# --personnames=\"John Doe & Jane Doe\"
+# --write-movie output.avi
+# --resolution 1920x1080
+# --fixed-fps 25
+# --movie-quality 0.75 (value between 0.0 [bad] and 1.0 [best])
+
+# It's also import to quit the project when done with the rendering.
+# There are different ways of doing so, in this example it's done via the
+# Animation Player -> Movie Quit On Finish
+
+# More:
+# https://docs.godotengine.org/en/latest/tutorials/animation/creating_movies.html#quitting-movie-maker-mode
+
+@export var id_node : Node
+@export var title_node : Node
+@export var subtitle_node : Node
+@export var personnames_node : Node
+
+@export var path_to_id_property := \"\"
+@export var path_to_title_property := \"\"
+@export var path_to_subtitle_property := \"\"
+@export var path_to_personnames_property := \"\"
+
+var id := \"\"
+var title := \"\"
+var subtitle := \"\"
+var personnames := \"\"
+
+func _ready():
+	if OS.has_feature(\"Editor\"):
+		return
+	
+	var arguments = {}
+	for argument in OS.get_cmdline_args():
+		if argument.find(\"=\") > -1:
+			var key_value = argument.split(\"=\")
+			arguments[key_value[0].lstrip(\"--\")] = key_value[1]
+		else:
+			arguments[argument.lstrip(\"--\")] = \"\"
+	
+	ProjectSettings.set_setting(\"editor/movie_writer/mjpeg_quality\", clamp(arguments.get(\"quality\", 0.75), 0.1, 1.0))
+	
+	id = arguments.get(\"id\", \"\")
+	title = arguments.get(\"title\", \"How to become the most amazing engine\")
+	subtitle = arguments.get(\"subtitle\", \"\")
+	personnames = arguments.get(\"personnames\", \"Godette Godot\")
+	
+	$ApplyTemplate.apply_template_vars(id, title, subtitle, personnames)
+"
+
+[sub_resource type="Animation" id="Animation_7u36l"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Labels/Title:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Labels/Personnames:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("LogoBlur/Logo:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("LogoBlur/Logo:instance_shader_parameters/a")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("LogoBlur/Logo:instance_shader_parameters/strength")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [6.0]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("LogoBlur:material:shader_parameter/strength")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [20.0]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Labels:material:shader_parameter/strength")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [10.0]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Background:position")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-12, -43)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("Background:rotation")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0204676]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("Reveal:position")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, -924)]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("Reveal:modulate")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("Labels/Line2D:scale")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("MainLogo:material:shader_parameter/strength")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [20.0]
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("MainLogo/Logo:instance_shader_parameters/a")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("MainLogo/Logo:instance_shader_parameters/strength")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [3.0]
+}
+
+[sub_resource type="Animation" id="Animation_f5a7a"]
+resource_name = "intro"
+length = 15.0
+step = 0.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Labels/Title:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(3.6, 4.4, 5.4),
+"transitions": PackedFloat32Array(1, 0.307786, 0.307786),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Labels/Personnames:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(3.6, 4.6, 5.6),
+"transitions": PackedFloat32Array(1, 0.307786, 0.307786),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("LogoBlur/Logo:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("LogoBlur/Logo:instance_shader_parameters/a")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(4.4, 5.6),
+"transitions": PackedFloat32Array(0.435275, 0.435275),
+"update": 0,
+"values": [0.0, 1.0]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("LogoBlur/Logo:instance_shader_parameters/strength")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(4.4, 5.6),
+"transitions": PackedFloat32Array(0.435275, 0.435275),
+"update": 0,
+"values": [3.0, 0.0]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("LogoBlur:material:shader_parameter/strength")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(4.4, 5.6),
+"transitions": PackedFloat32Array(0.435275, 0.435275),
+"update": 0,
+"values": [20.0, 0.0]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Labels:material:shader_parameter/strength")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(4.4, 5.6),
+"transitions": PackedFloat32Array(0.482968, 0.482968),
+"update": 0,
+"values": [10.0, 0.0]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Background:position")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0, 15),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(-12, -43), Vector2(-126, 2)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("Background:rotation")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0, 15),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0204676, -0.0169189]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("Reveal:position")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0, 0.6),
+"transitions": PackedFloat32Array(0.366021, 0.366021),
+"update": 0,
+"values": [Vector2(0, -924), Vector2(-927, -30)]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("Reveal:modulate")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0, 0.6, 14, 15),
+"transitions": PackedFloat32Array(0.366021, 0.366021, 0.366021, 0.366021),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("Labels/Line2D:scale")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(4.6, 5.4),
+"transitions": PackedFloat32Array(-4, -4),
+"update": 0,
+"values": [Vector2(1e-05, 1), Vector2(1, 1)]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("MainLogo:material:shader_parameter/strength")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0.2, 0.8, 3.2, 3.8),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [20.0, 0.0, 0.0, 20.0]
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("MainLogo/Logo:instance_shader_parameters/a")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0.2, 0.8, 3.2, 3.8),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [0.0, 1.0, 1.0, 0.0]
+}
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("MainLogo/Logo:instance_shader_parameters/strength")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(0.2, 0.8, 3.2, 3.8),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [3.0, 0.0, 0.0, 3.0]
+}
+tracks/15/type = "method"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("Gleam6")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(0.8),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [&"default", 1.0, false],
+"method": &"play"
+}]
+}
+tracks/16/type = "method"
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/path = NodePath("Gleam7")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/keys = {
+"times": PackedFloat32Array(9.6),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [&"default", 1.0, false],
+"method": &"play"
+}]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_nqosa"]
+_data = {
+&"RESET": SubResource("Animation_7u36l"),
+&"intro": SubResource("Animation_f5a7a")
+}
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_f2uac"]
+blend_mode = 1
+
+[sub_resource type="Gradient" id="Gradient_62je6"]
+colors = PackedColorArray(1, 1, 1, 1, 0.0781912, 0.52173, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_uuvj4"]
+gradient = SubResource("Gradient_62je6")
+width = 32
+height = 32
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+
+[sub_resource type="Gradient" id="Gradient_181sc"]
+colors = PackedColorArray(0, 0.201633, 0.3125, 1, 1, 1, 1, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_2td70"]
+gradient = SubResource("Gradient_181sc")
+
+[sub_resource type="Gradient" id="Gradient_fudmm"]
+offsets = PackedFloat32Array(0, 0.441748, 1)
+colors = PackedColorArray(1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_xp4ws"]
+gradient = SubResource("Gradient_fudmm")
+
+[sub_resource type="Curve" id="Curve_75uth"]
+_limits = [0.0, 3.0, 0.0, 1.0]
+_data = [Vector2(0.149573, 0.659341), 0.0, 0.0, 0, 0, Vector2(1, 3), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_kp1dl"]
+curve = SubResource("Curve_75uth")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_d5287"]
+lifetime_randomness = 0.6
+particle_flag_disable_z = true
+particle_flag_damping_as_friction = true
+emission_shape_scale = Vector3(960, 540, 1)
+emission_shape = 3
+emission_box_extents = Vector3(1, 1, 1)
+direction = Vector3(0, -1, 0)
+spread = 0.0
+initial_velocity_min = 100.0
+initial_velocity_max = 500.0
+gravity = Vector3(0, -100, 0)
+damping_min = 0.5
+damping_max = 0.5
+scale_max = 10.0
+scale_over_velocity_min = 10.0
+scale_over_velocity_max = 400.0
+scale_over_velocity_curve = SubResource("CurveTexture_kp1dl")
+color_ramp = SubResource("GradientTexture1D_xp4ws")
+color_initial_ramp = SubResource("GradientTexture1D_2td70")
+turbulence_enabled = true
+turbulence_noise_scale = 9.95
+turbulence_influence_min = 0.01
+turbulence_influence_max = 0.15
+
+[sub_resource type="Gradient" id="Gradient_7jfgq"]
+colors = PackedColorArray(0, 0.312983, 0.67152, 0, 0.0313726, 0.45098, 0.729412, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_nismo"]
+gradient = SubResource("Gradient_7jfgq")
+fill_from = Vector2(0.781659, 1)
+fill_to = Vector2(0.855895, 0.113712)
+
+[sub_resource type="Shader" id="Shader_xvqab"]
+code = "shader_type canvas_item;
+render_mode unshaded;
+
+/**
+ * How blurry the result should be.
+ * This value will cause the shader to sample each pixel's neighbors up to `strength` pixels away and blur them together.
+ */
+uniform float strength : hint_range(0.0, 20.0) = 0.0;
+
+/**
+ * Exponent value for the number of samples to take.
+ * This value affects the quality at the cost of performance.
+ * The number of samples taken will be 2 to the power of this value, which means that every time you increment this value by one it doubles the required processing time.
+ */
+uniform int sample_power : hint_range(3, 8, 1) = 4;
+
+/**
+ * Check this box when using this on a CanvasGroup.
+ */
+uniform bool is_canvas_group = false;
+
+uniform sampler2D screen_texture : hint_screen_texture, repeat_disable, filter_nearest;
+
+vec2 rotate(vec2 v, float angle) {
+	mat2 rotation_matrix = mat2(vec2(cos(angle), sin(angle)), vec2(-sin(angle), cos(angle)));
+    return v * rotation_matrix;
+}
+
+void fragment() {
+    vec2 pixel_size = is_canvas_group ? SCREEN_PIXEL_SIZE : TEXTURE_PIXEL_SIZE;
+    vec2 uv = is_canvas_group ? SCREEN_UV : UV;
+
+	float samples = float(pow(2.0, float(sample_power)));
+	float layer_increment = strength / samples;
+	float angle_increment = TAU / samples;
+
+	// Fetch the color of the processed pixel.
+	vec4 color;
+	if (is_canvas_group) {
+		color = textureLod(screen_texture, uv, 0.0);
+	} else {
+		color = textureLod(TEXTURE, uv, 0.0);
+	}
+
+
+	// Iterate over samples number of layers. Skip this loop entirely if the strength is 0.
+	for (float d = layer_increment; d <= strength && strength > 0.0; d += layer_increment) {
+		// Create an empty vec4 to store the average color of the current layer.
+		vec4 layer_color = vec4(0.0, 0.0, 0.0, 0.0);
+
+		// Iterate over samples number of angles.
+		for (float t = 0.0; t < TAU; t += angle_increment) {
+			vec2 sample_uv = uv + rotate(pixel_size * d, t);
+			vec4 sample_color;
+			if (is_canvas_group) {
+				sample_color = textureLod(screen_texture, sample_uv, 0.0);
+			} else {
+				sample_color = textureLod(TEXTURE, sample_uv, 0.0);
+			}
+			layer_color += sample_color;
+		}
+
+		// Find the average color of the current layer.
+		layer_color /= samples;
+
+		// Determine the weight given to the current layer. Farther layers will have less weight.
+		float weight = 1.0 - sqrt(d / strength);
+
+		// Mix the current layer's color with the processed pixel's color by the calculated weight.
+		color = mix(color, layer_color, weight);
+	}
+
+	if (is_canvas_group) {
+		color.rgb /= color.a > 0.0001 ? color.a : 1.0;
+		COLOR *= color;
+	} else {
+		COLOR = color;
+	}
+}
+"
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_nismo"]
+shader = SubResource("Shader_xvqab")
+shader_parameter/strength = 20.0
+shader_parameter/sample_power = 4
+shader_parameter/is_canvas_group = true
+
+[sub_resource type="Shader" id="Shader_rfrit"]
+code = "shader_type canvas_item;
+
+instance uniform float strength = 4.0;
+instance uniform float a = 1.0;
+
+void fragment() {
+    COLOR = textureLod(TEXTURE, UV, strength);
+	COLOR.a *= a;
+}"
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_e7xv1"]
+shader = SubResource("Shader_rfrit")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_rfrit"]
+shader = SubResource("Shader_xvqab")
+shader_parameter/strength = 20.0
+shader_parameter/sample_power = 4
+shader_parameter/is_canvas_group = true
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_xvqab"]
+shader = SubResource("Shader_xvqab")
+shader_parameter/strength = 10.0
+shader_parameter/sample_power = 4
+shader_parameter/is_canvas_group = true
+
+[sub_resource type="Gradient" id="Gradient_xvqab"]
+colors = PackedColorArray(0, 0, 0, 1, 0, 0.235294, 0.588235, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_rfrit"]
+gradient = SubResource("Gradient_xvqab")
+fill_from = Vector2(0.641921, 1)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_mq7ga"]
+blend_mode = 1
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wh177"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_rr4wi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_mq7ga")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_5fwf0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_2yju1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_hshqm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_rbsjt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_v1k16")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_ikarx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_tpmgm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_atgev")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_n1w7e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_0jeur")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_6ft4n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_8cyah")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_fk6oj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_ynhbd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_m3t37")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_r80p6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_drypp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_ijlys")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_bbfg8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_2i2rp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_otbi5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_ui270")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_mi3s4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_uuh7m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_uvrjt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_8roxd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_6lrit")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_px5cq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_vdsed")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_2wnn0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_6uujt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_58njv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_7xvv2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_2uboq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_fh14g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_20m0g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_pn2ky")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_50cwc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_ov7kp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_0v0a0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_0b6bc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_i614r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_ihd6y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_7sn7l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53_m1ccv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_yj2m0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_tinak")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_r0p7s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_gis6m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_nrt63")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_m5he7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_8gupu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("61_d5v2j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("62_ob8yy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("63_r1q8v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("64_6fqsk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("65_w4m14")
+}, {
+"duration": 1.0,
+"texture": ExtResource("66_3gs8p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("67_rbrvh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("68_d6fro")
+}, {
+"duration": 1.0,
+"texture": ExtResource("69_ch577")
+}, {
+"duration": 1.0,
+"texture": ExtResource("70_i48tj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("71_l53g4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("72_wd82x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("73_bvjk5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("74_oijrg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("75_07tyd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("76_ayxvx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("77_j1d4s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("78_fwp6r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("79_2yixu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("80_lrmhp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("81_n1rwo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("82_myngq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("83_1sx18")
+}, {
+"duration": 1.0,
+"texture": ExtResource("84_qjj3j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("85_hqow0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("86_tj7pm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("87_1am41")
+}, {
+"duration": 1.0,
+"texture": ExtResource("88_rab8d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("89_m1yyq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("90_6ejoq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("91_hdmb1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("92_65rdi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("93_fnfal")
+}, {
+"duration": 1.0,
+"texture": ExtResource("94_wibdv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("95_5wvu1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("96_uh3xs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("97_ckqdk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("98_810p4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("99_bgevw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("100_ysccn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("101_kyqxs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("102_6eq4d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("103_k3kjx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("104_71l2h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("105_2th2a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("106_fj8vo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("107_uhqgs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("108_mrpg1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("109_y5g7u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("110_38v4f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("111_wi477")
+}, {
+"duration": 1.0,
+"texture": ExtResource("112_ivrau")
+}, {
+"duration": 1.0,
+"texture": ExtResource("113_pstop")
+}, {
+"duration": 1.0,
+"texture": ExtResource("114_0sb3y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("115_x4m00")
+}, {
+"duration": 1.0,
+"texture": ExtResource("116_e7cd3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("117_5uj3q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("118_e6pxw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("119_h5a8e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("120_60jeb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("121_4w8qi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("122_41xyy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("123_v3o5l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("124_irgrq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("125_kcb7q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("126_u5gm0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("127_eaivk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("128_aqb8p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("129_c58io")
+}, {
+"duration": 1.0,
+"texture": ExtResource("130_e8o8x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("131_vl1u8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("132_k3e0k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("133_iewac")
+}, {
+"duration": 1.0,
+"texture": ExtResource("134_nyefg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("135_22n1a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("136_21bya")
+}, {
+"duration": 1.0,
+"texture": ExtResource("137_pvx11")
+}, {
+"duration": 1.0,
+"texture": ExtResource("138_8nqrl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("139_hq4vp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("140_2oopv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("141_hpr7o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("142_jwna0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("143_71sg6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("144_vm0lg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("145_w4rwt")
+}],
+"loop": false,
+"name": &"default",
+"speed": 24.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_rr4wi")
+}],
+"loop": true,
+"name": &"stop",
+"speed": 5.0
+}]
+
+[node name="GodotFestIntro" type="Control" node_paths=PackedStringArray("title_node", "personnames_node")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = SubResource("GDScript_2jola")
+title_node = NodePath("Labels/Title")
+personnames_node = NodePath("Labels/Personnames")
+path_to_title_property = "text"
+path_to_personnames_property = "text"
+
+[node name="ApplyTemplate" type="Node" parent="."]
+script = ExtResource("1_7jfgq")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_nqosa")
+}
+autoplay = "intro"
+movie_quit_on_finish = true
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -12.0
+offset_top = -43.0
+offset_right = 141.0
+offset_bottom = 43.0
+grow_horizontal = 2
+grow_vertical = 2
+rotation = 0.0204676
+texture = ExtResource("2_nismo")
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="."]
+modulate = Color(0, 0.129412, 0.176471, 1)
+material = SubResource("CanvasItemMaterial_f2uac")
+position = Vector2(1005, 527)
+amount = 10
+texture = SubResource("GradientTexture2D_uuvj4")
+lifetime = 4.0
+preprocess = 4.0
+fixed_fps = 60
+interpolate = false
+process_material = SubResource("ParticleProcessMaterial_d5287")
+
+[node name="Overlay" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("GradientTexture2D_nismo")
+
+[node name="MainLogo" type="CanvasGroup" parent="."]
+material = SubResource("ShaderMaterial_nismo")
+
+[node name="Logo" type="Sprite2D" parent="MainLogo"]
+texture_filter = 6
+material = SubResource("ShaderMaterial_e7xv1")
+instance_shader_parameters/a = 0.0
+instance_shader_parameters/strength = 3.0
+position = Vector2(960, 540)
+scale = Vector2(0.7125, 0.7125)
+texture = ExtResource("3_20g0g")
+
+[node name="LogoBlur" type="CanvasGroup" parent="."]
+material = SubResource("ShaderMaterial_rfrit")
+
+[node name="Logo" type="Sprite2D" parent="LogoBlur"]
+texture_filter = 6
+material = SubResource("ShaderMaterial_e7xv1")
+instance_shader_parameters/a = 0.0
+instance_shader_parameters/strength = 6.0
+position = Vector2(243.75, 125)
+scale = Vector2(0.385, 0.385)
+texture = ExtResource("3_20g0g")
+
+[node name="Labels" type="CanvasGroup" parent="."]
+material = SubResource("ShaderMaterial_xvqab")
+
+[node name="Title" type="Label" parent="Labels"]
+unique_name_in_owner = true
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 83.5
+offset_top = 272.0
+offset_right = 1837.5
+offset_bottom = 607.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("4_wcry5")
+theme_override_font_sizes/font_size = 84
+text = "Title"
+horizontal_alignment = 1
+vertical_alignment = 2
+autowrap_mode = 3
+
+[node name="Line2D" type="Line2D" parent="Labels"]
+position = Vector2(960, -211)
+points = PackedVector2Array(-512, 832, 512, 832)
+width = 4.0
+
+[node name="Personnames" type="Label" parent="Labels"]
+unique_name_in_owner = true
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 87.0
+offset_top = 640.0
+offset_right = 1830.0
+offset_bottom = 898.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("4_wcry5")
+theme_override_font_sizes/font_size = 68
+text = "Personnames"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="Reveal" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -924.0
+offset_right = 974.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("GradientTexture2D_rfrit")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("5_nismo")
+volume_db = -12.0
+autoplay = true
+
+[node name="Gleam6" type="AnimatedSprite2D" parent="."]
+material = SubResource("CanvasItemMaterial_mq7ga")
+scale = Vector2(1.5, 1.5)
+sprite_frames = ExtResource("6_20g0g")
+autoplay = "stop"
+centered = false
+
+[node name="Gleam7" type="AnimatedSprite2D" parent="."]
+material = SubResource("CanvasItemMaterial_mq7ga")
+scale = Vector2(1.5, 1.5)
+sprite_frames = SubResource("SpriteFrames_wh177")
+autoplay = "stop"
+centered = false
